@@ -1,5 +1,6 @@
 frontend/.env
 backend/.env
+admin/.env
 frontend/node_modules
 frontend/dist
 admin/node_modules
